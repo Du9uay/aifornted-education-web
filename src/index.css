@@ -1,0 +1,461 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+/* IT科技风格色彩系统变量 */
+:root {
+  /* 深色科技主题 */
+  --tech-dark-900: #0a0e1a;  /* 深邃黑蓝 - 主背景 */
+  --tech-dark-800: #0f1729;  /* 暗夜蓝 - 次级背景 */
+  --tech-dark-700: #1a2332;  /* 深灰蓝 - 卡片背景 */
+  --tech-dark-600: #252f3f;  /* 中灰蓝 - 边框 */
+  
+  /* 科技蓝色调 */
+  --tech-blue-500: #1677ff;  /* 主蓝色 */
+  --tech-blue-400: #4096ff;  /* 亮蓝色 */
+  --tech-blue-300: #69b1ff;  /* 浅蓝色 */
+  
+  /* 科技青色调 */
+  --tech-cyan-500: #13c2c2;  /* 主青色 */
+  --tech-cyan-400: #36cfc9;  /* 亮青色 */
+  
+  /* 科技紫色调 */
+  --tech-purple-500: #722ed1;  /* 主紫色 */
+  --tech-purple-400: #9254de;  /* 亮紫色 */
+  
+  /* 文本色彩 */
+  --text-primary: #ffffff;    /* 主文本 */
+  --text-secondary: #b8c5d6;  /* 次级文本 */
+  --text-muted: #8b98a8;      /* 弱化文本 */
+  
+  /* 功能色 */
+  --success: #52c41a;
+  --warning: #fa8c16;
+  --error: #ff4d4f;
+  
+  /* 兼容旧变量 */
+  --bg-ocean-900: var(--tech-dark-900);
+  --surf-tundra-700: var(--tech-dark-700);
+  --text-cashmere-100: var(--text-primary);
+  --accent-sand-500: var(--tech-blue-500);
+  --accent-sand-500-16: rgba(22, 119, 255, 0.16);
+  --accent-sand-500-08: rgba(22, 119, 255, 0.08);
+  --line-omega: var(--tech-dark-600);
+  --text-muted: var(--text-muted);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* IT科技风格渐变背景 */
+  background: 
+    /* 顶部科技蓝光晕 */
+    radial-gradient(ellipse at top, rgba(22, 119, 255, 0.15) 0%, transparent 50%),
+    /* 左侧紫色光晕 */
+    radial-gradient(ellipse at left, rgba(114, 46, 209, 0.08) 0%, transparent 40%),
+    /* 右下青色光晕 */
+    radial-gradient(ellipse at bottom right, rgba(19, 194, 194, 0.1) 0%, transparent 50%),
+    /* 深色基底 */
+    linear-gradient(180deg, var(--tech-dark-900) 0%, var(--tech-dark-800) 100%);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* 统一的按钮样式 */
+.btn-primary {
+  background: linear-gradient(135deg, var(--tech-blue-500) 0%, var(--tech-purple-500) 100%);
+  color: var(--text-primary);
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 16px rgba(22, 119, 255, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--tech-blue-400) 0%, var(--tech-purple-400) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(22, 119, 255, 0.4);
+}
+.btn-primary:active {
+  filter: brightness(0.97);
+}
+.btn-primary:focus {
+  outline: none;
+}
+
+/* 统一的卡片样式 - IT科技风磨砂玻璃效果 */
+.card-base {
+  background: linear-gradient(135deg, 
+    rgba(22, 119, 255, 0.08) 0%, 
+    rgba(114, 46, 209, 0.05) 100%);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-base:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(135deg, 
+    rgba(22, 119, 255, 0.12) 0%, 
+    rgba(114, 46, 209, 0.08) 100%);
+  box-shadow: 
+    0 12px 48px rgba(22, 119, 255, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  border-color: rgba(22, 119, 255, 0.3);
+}
+.card-base:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.15), 
+              0 0 0 0.5px rgba(255, 255, 255, 0.2) inset;
+  background: rgba(15, 59, 102, 0.24);
+}
+
+/* 简洁的组件加载动画 */
+@keyframes fadeIn {
+  from { 
+    opacity: 0;
+  }
+  to { 
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 动画工具类 */
+.animate-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
+
+.animate-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+/* 动画延迟 */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+.delay-600 { animation-delay: 0.6s; }
+.delay-700 { animation-delay: 0.7s; }
+.delay-800 { animation-delay: 0.8s; }
+
+/* 统一的玻璃效果 - 增强版 */
+.glass-effect {
+  background: rgba(26, 35, 50, 0.6);
+  backdrop-filter: blur(30px) saturate(200%);
+  -webkit-backdrop-filter: blur(30px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 
+    0 4px 24px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+}
+
+/* 深度玻璃效果 - 用于重要组件 */
+.glass-deep {
+  background: rgba(11, 42, 74, 0.12);
+  backdrop-filter: blur(40px) saturate(180%) brightness(1.1);
+  -webkit-backdrop-filter: blur(40px) saturate(180%) brightness(1.1);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12),
+              0 0 0 0.5px rgba(255, 255, 255, 0.15) inset;
+  border-radius: 24px;
+}
+
+/* 轻量玻璃效果 - 用于小组件 */
+.glass-light {
+  background: rgba(230, 238, 248, 0.03);
+  backdrop-filter: blur(12px) saturate(150%);
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+}
+
+/*/* 交互态统一样式 */
+.focus-accent {
+  outline: none;
+}
+
+/* 移除所有按钮的边框和轮廓 */
+button:focus,
+button:focus-visible,
+.btn-primary:focus,
+.btn-primary:focus-visible,
+.btn-glass:focus,
+.btn-glass:focus-visible {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/*/* 确保导航栏按钮无边框 */
+nav button {
+  border: none !important;
+  outline: none !important;
+}
+
+/* 移除所有可能的焦点样式 */
+*:focus,
+*:focus-visible,
+*:focus-within {
+  outline: none !important;
+}
+
+/* 特别针对导航栏的所有交互元素 */
+nav a:focus,
+nav button:focus,
+nav a:focus-visible,
+nav button:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* 保留原有样式以兼容 - 更新为磨砂玻璃风格 */
+.glass-card {
+  background: rgba(11, 42, 74, 0.14);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1), 
+              0 0 0 0.5px rgba(255, 255, 255, 0.1) inset;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--accent-sand-500) 0%, var(--text-cashmere-100) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* 隐藏滚动条样式 */
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+
+/* 按钮玻璃效果 */
+.btn-glass {
+  background: rgba(59, 162, 246, 0.15);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  color: var(--text-cashmere-100);
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 500;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08),
+              0 0 0 0.5px rgba(255, 255, 255, 0.08) inset;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-glass:hover {
+  background: rgba(59, 162, 246, 0.25);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 32px rgba(0, 0, 0, 0.12),
+              0 0 0 0.5px rgba(255, 255, 255, 0.12) inset;
+}
+
+/* 输入框玻璃效果 */
+.input-glass {
+  background: rgba(11, 42, 74, 0.07);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: var(--text-cashmere-100);
+  box-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.05) inset;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.input-glass:focus {
+  background: rgba(11, 42, 74, 0.12);
+  box-shadow: 0 0 0 2px rgba(59, 162, 246, 0.35),
+              0 0 0 0.5px rgba(255, 255, 255, 0.1) inset;
+  outline: none;
+}
+.input-glass::placeholder {
+  color: var(--text-muted);
+}
+
+/* 导航栏玻璃效果 */
+.nav-glass {
+  background: rgba(11, 42, 74, 0.08);
+  backdrop-filter: blur(24px) saturate(180%) brightness(1.05);
+  -webkit-backdrop-filter: blur(24px) saturate(180%) brightness(1.05);
+  box-shadow: 0 1px 0 0 rgba(255, 255, 255, 0.05) inset;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  
+  /* 移动端减少模糊度以提升性能 */
+  .card-base, .glass-effect, .glass-card, .glass-deep {
+    backdrop-filter: blur(12px) saturate(150%);
+    -webkit-backdrop-filter: blur(12px) saturate(150%);
+  }
+}
+
+/* 性能优化样式 */
+/* 启用GPU加速 */
+.gpu-accelerated {
+  transform: translateZ(0);
+  will-change: transform;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* 优化过渡性能 */
+* {
+  /* 只在需要时使用will-change */
+  will-change: auto;
+}
+
+/* 简化的模糊效果 - 用于性能优化 */
+.glass-effect-light {
+  background: rgba(11, 42, 74, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+}
+
+/* Markdown 内容样式（浅色文本、分层标题、等宽代码块） */
+.markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4 {
+  color: var(--text-cashmere-100);
+}
+.markdown-body p, .markdown-body li {
+  color: color-mix(in oklab, var(--text-cashmere-100) 88%, #000 12%);
+  line-height: 1.9;
+}
+.markdown-body code, .markdown-body pre {
+  background: rgba(255,255,255,0.06);
+  border-radius: 8px;
+}
+.markdown-body pre {
+  padding: 12px 14px;
+  overflow: auto;
+}
+.markdown-body a {
+  color: var(--accent-sand-500);
+}
+
+
+/* 减少动画复杂度 */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    animation-delay: 0.01ms !important;
+  }
+}
+
+/* 优化卡片悬浮效果 */
+.card-optimized {
+  transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+  will-change: auto;
+}
+.card-optimized:hover {
+  transform: translateY(-2px);
+  will-change: transform, box-shadow;
+}
+
+/* 简化的阴影效果 */
+.shadow-optimized {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.shadow-optimized-hover:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+
+/* 高级缓动效果类 */
+.ease-out-cubic {
+  transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.ease-in-out-quart {
+  transition-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.ease-out-quint {
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.ease-out-back {
+  transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* 简洁的悬浮效果 */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/* 页面过渡效果 */
+.page-enter {
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.page-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.page-exit-active {
+  opacity: 0;
+  transform: translateY(-50px);
+  transition: opacity 0.6s cubic-bezier(0.55, 0.085, 0.68, 0.53),
+              transform 0.6s cubic-bezier(0.55, 0.085, 0.68, 0.53);
+}
+
+ 
