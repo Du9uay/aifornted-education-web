@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/aifornted-education-web/static/css/main.812615ae.css",
+    "main.js": "/aifornted-education-web/static/js/main.ebc18115.js",
+    "index.html": "/aifornted-education-web/index.html",
+    "main.812615ae.css.map": "/aifornted-education-web/static/css/main.812615ae.css.map",
+    "main.ebc18115.js.map": "/aifornted-education-web/static/js/main.ebc18115.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.812615ae.css",
+    "static/js/main.ebc18115.js"
+  ]
+}
