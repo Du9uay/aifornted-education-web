@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Code, Cpu, Bot, GitBranch, Zap, TrendingUp, Target, ChevronRight } from 'lucide-react';
 import { motion, useAnimation, useInView, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, BookOpen, Users, Award, Settings, Network,  Rocket, Trophy, Sparkles, CheckCircle, GPT, N8N, Runway, SeedDream, LumaAI, Building2, Film, Camera, Lightbulb, Edit3 ,Briefcase,Coze,Claude, Copilot} from '../components/Icons';
+import DigitalAvatarPlayer from '../components/DigitalAvatarPlayer';
 
 const HomePage: React.FC = () => {
   const [animatedStats, setAnimatedStats] = useState<{[key: string]: number}>({});
@@ -116,7 +117,7 @@ const HomePage: React.FC = () => {
 
         {/* 新增大标题：为什么要学习这节课 */}
         <motion.section
-          className="mb-16 text-center"
+          className="mb-16 text-center relative"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -147,11 +148,17 @@ const HomePage: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.6 }}
           />
+
+          {/* 数字人播放器1 - 为什么要学习这节课标题 */}
+          <DigitalAvatarPlayer
+            videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYqXCNXNeDA.mov"
+            position={{ top: 0, right: '-16rem' }}
+          />
         </motion.section>
 
         {/* 第一部分：为什么要关注行业 */}
         <motion.section
-          className="mb-20"
+          className="mb-20 relative"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.8 }}
@@ -330,6 +337,12 @@ const HomePage: React.FC = () => {
               </motion.div>
             </div>
           </motion.div>
+
+          {/* 数字人播放器2 - 为什么要关注行业 */}
+          <DigitalAvatarPlayer
+            videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYzc19WglMj.mov"
+            position={{ top: 380, right: '-16rem' }}
+          />
         </motion.section>
 
         {/* 第二部分：为什么要分清企业类型 */}
@@ -337,7 +350,7 @@ const HomePage: React.FC = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="mb-20"
+          className="mb-20 relative"
         >
           {/* 章节标题 */}
           <motion.div
@@ -562,7 +575,7 @@ const HomePage: React.FC = () => {
 
         {/* 第三部分：关于岗位你该知道的是 */}
         <motion.section
-          className="mb-20"
+          className="mb-20 relative"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.8 }}
@@ -776,11 +789,17 @@ const HomePage: React.FC = () => {
               </div>
             </div>
           </motion.div>
+
+          {/* 数字人播放器3 - 关于岗位你该知道的是 */}
+          <DigitalAvatarPlayer
+            videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYzc19WdI1h.mov"
+            position={{ top: 200, right: '-16rem' }}
+          />
         </motion.section>
 
         {/* 第四部分：通过学习，你能学到什么 */}
         <motion.section
-          className="mb-20"
+          className="mb-20 relative"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.8 }}
@@ -1028,10 +1047,16 @@ const HomePage: React.FC = () => {
               </div>
             </motion.div>
           </div>
+
+          {/* 数字人播放器4 - 通过学习，你能学到什么（课程相关） */}
+          <DigitalAvatarPlayer
+            videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYzc19W8AqB.mov"
+            position={{ top: 200, right: '-16rem' }}
+          />
         </motion.section>
 
         {/* 职业发展方向 - 从CareersPage复制 */}
-        <div className="mb-20">
+        <div className="mb-20 relative">
           <div className="text-center mb-16">
             <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-tech-purple-500 to-tech-cyan-500 rounded-2xl mb-6 shadow-2xl shadow-tech-purple-500/30 hover-lift animate-in">
               <Users className="w-12 h-12 text-white" />
@@ -1329,6 +1354,12 @@ const HomePage: React.FC = () => {
             </div>
 
           </div>
+
+          {/* 数字人播放器5 - 职业发展方向 */}
+          <DigitalAvatarPlayer
+            videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYzc19WLXAo.mov"
+            position={{ top: 16, right: '-16rem' }}
+          />
         </div>
 
         {/* 开始学习课程卡片 */}
