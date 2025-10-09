@@ -519,13 +519,13 @@ const FutureTrendsPage: React.FC = () => {
         <div className="text-center mt-16">
           <div className="inline-block bg-tech-dark-800/60 backdrop-blur-xl border border-tech-dark-600/30 rounded-2xl p-1">
             <Link
-              to="/course-summary"
+              to="/course-test"
               className="group flex items-center px-8 py-4 bg-gradient-to-r from-tech-orange-500 to-tech-red-500 text-white rounded-xl font-semibold hover:shadow-lg hover:shadow-tech-orange-500/30 transition-all duration-300"
             >
               <BookOpen className="w-6 h-6 mr-3 group-hover:animate-pulse" />
               <div className="text-left">
-                <div className="text-lg font-bold">下一章节</div>
-                <div className="text-sm opacity-90">课程内容总结</div>
+                <div className="text-lg font-bold">完成学习</div>
+                <div className="text-sm opacity-90">开始课堂测试</div>
               </div>
               <ArrowRight className="w-6 h-6 ml-4 group-hover:translate-x-1 transition-transform" />
             </Link>

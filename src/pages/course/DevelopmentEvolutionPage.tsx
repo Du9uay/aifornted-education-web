@@ -191,7 +191,7 @@ const DevelopmentEvolutionPage: React.FC = () => {
           
           <div className="relative">
             {/* 连接线 */}
-            <div className="absolute left-16 top-0 bottom-0 w-0.5 bg-gradient-to-b from-tech-orange-400/40 via-tech-blue-400/40 to-tech-purple-400/40" />
+            
             
             <div className="space-y-12">
               {efficiencyLeaps.map((leap, index) => (

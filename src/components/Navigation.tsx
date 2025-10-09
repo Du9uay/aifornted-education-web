@@ -40,19 +40,20 @@ const Navigation: React.FC = () => {
     <>
     <nav className="fixed top-0 left-0 right-0 z-50 bg-tech-dark-900/80 backdrop-blur-xl border-b border-tech-dark-600/30">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="flex items-center justify-between h-16">
-          {/* Trial Button and Logo */}
-          <div className="flex items-center space-x-4">
-            {/* Trial Experience Button */}
-            <button
-              onClick={() => setIsTrialModalOpen(true)}
-              className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white rounded-xl font-medium text-sm transition-all duration-300 hover:scale-105 shadow-lg hover:shadow-purple-500/30"
-            >
-              <Play className="w-4 h-4" />
-              <span>直播回放</span>
-            </button>
+        {/* Trial Experience Button - 最左侧独立按钮 */}
+        <div className="absolute left-6 top-1/2 -translate-y-1/2">
+          <button
+            onClick={() => setIsTrialModalOpen(true)}
+            className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white rounded-xl font-medium text-sm transition-all duration-300 hover:scale-105 shadow-lg hover:shadow-purple-500/30"
+          >
+            <Play className="w-4 h-4" />
+            <span>直播回放</span>
+          </button>
+        </div>
 
-            {/* Logo */}
+        <div className="flex items-center justify-between h-16">
+          {/* Logo */}
+          <div className="flex items-center space-x-4 ml-32">
             <Link to="/" className="flex items-center space-x-3 group">
             <div className="w-10 h-10 bg-gradient-to-br from-tech-blue-500 to-tech-purple-500 rounded-xl flex items-center justify-center shadow-lg shadow-tech-blue-500/20 group-hover:shadow-tech-blue-500/40 transition-all duration-300">
               <Cpu className="w-6 h-6 text-white" />
