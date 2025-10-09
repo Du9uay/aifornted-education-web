@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/aifornted-education-web/static/css/main.458e0d0f.css",
-    "main.js": "/aifornted-education-web/static/js/main.66734ede.js",
+    "main.css": "/aifornted-education-web/static/css/main.fabae7da.css",
+    "main.js": "/aifornted-education-web/static/js/main.c14028d6.js",
     "index.html": "/aifornted-education-web/index.html",
-    "main.458e0d0f.css.map": "/aifornted-education-web/static/css/main.458e0d0f.css.map",
-    "main.66734ede.js.map": "/aifornted-education-web/static/js/main.66734ede.js.map"
+    "main.fabae7da.css.map": "/aifornted-education-web/static/css/main.fabae7da.css.map",
+    "main.c14028d6.js.map": "/aifornted-education-web/static/js/main.c14028d6.js.map"
   },
   "entrypoints": [
-    "static/css/main.458e0d0f.css",
-    "static/js/main.66734ede.js"
+    "static/css/main.fabae7da.css",
+    "static/js/main.c14028d6.js"
   ]
 }
