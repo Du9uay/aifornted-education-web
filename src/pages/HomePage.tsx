@@ -152,7 +152,7 @@ const HomePage: React.FC = () => {
           {/* 数字人播放器1 - 为什么要学习这节课标题 */}
           <DigitalAvatarPlayer
             videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYqXCNXNeDA.mov"
-            position={{ top: 0, right: '-16rem' }}
+            position={{ top: 0, right: '-12rem' }}
           />
         </motion.section>
 
@@ -341,7 +341,7 @@ const HomePage: React.FC = () => {
           {/* 数字人播放器2 - 为什么要关注行业 */}
           <DigitalAvatarPlayer
             videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYzc19WglMj.mov"
-            position={{ top: 380, right: '-16rem' }}
+            position={{ top: 380, right: '-12rem' }}
           />
         </motion.section>
 
@@ -793,7 +793,7 @@ const HomePage: React.FC = () => {
           {/* 数字人播放器3 - 关于岗位你该知道的是 */}
           <DigitalAvatarPlayer
             videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYzc19WdI1h.mov"
-            position={{ top: 200, right: '-16rem' }}
+            position={{ top: 200, right: '-12rem' }}
           />
         </motion.section>
 
@@ -1051,7 +1051,7 @@ const HomePage: React.FC = () => {
           {/* 数字人播放器4 - 通过学习，你能学到什么（课程相关） */}
           <DigitalAvatarPlayer
             videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYzc19W8AqB.mov"
-            position={{ top: 200, right: '-16rem' }}
+            position={{ top: 200, right: '-12rem' }}
           />
         </motion.section>
 
@@ -1358,7 +1358,7 @@ const HomePage: React.FC = () => {
           {/* 数字人播放器5 - 职业发展方向 */}
           <DigitalAvatarPlayer
             videoUrl="https://ddcz-1315997005.cos.ap-nanjing.myqcloud.com/static/video/web_teach/recuYzc19WLXAo.mov"
-            position={{ top: 16, right: '-16rem' }}
+            position={{ top: 16, right: '-12re m' }}
           />
         </div>
 
